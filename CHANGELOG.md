@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.0] - 2026-11-27
+
+- Added verbatim Pro dialog transcript in `docs/PRO_DIALOG.md`.
+
 ## [1.1.0] - 2026-11-27
 
 - Added `sync_mapping_text.ps1` to repair stale action text after mapping renames.

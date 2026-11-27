@@ -43,6 +43,7 @@ mousekey-pro-bypass/
 │  └─ verify_state.ps1
 ├─ docs/
 │  ├─ BYPASS_ANALYSIS.md
+│  ├─ PRO_DIALOG.md
 │  ├─ REVERSE_ENGINEERING.md
 │  └─ TROUBLESHOOTING.md
 ├─ evidence/
