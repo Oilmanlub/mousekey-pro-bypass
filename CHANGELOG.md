@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.0] - 2026-11-27
+
+- Added `sync_mapping_text.ps1` to repair stale action text after mapping renames.
+- Documented the rename-sync command in `README.md`.
+
 ## [1.0.0] - 2026-11-27
 
 - Added persistent Pro state bypass for MouseKey 2.2.6.0.

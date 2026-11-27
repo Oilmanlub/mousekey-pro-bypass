@@ -39,6 +39,7 @@ mousekey-pro-bypass/
 ├─ .gitattributes
 ├─ scripts/
 │  ├─ MOUSEKEY_pro_bypass.ps1
+│  ├─ sync_mapping_text.ps1
 │  └─ verify_state.ps1
 ├─ docs/
 │  ├─ BYPASS_ANALYSIS.md
@@ -90,6 +91,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -File ".\scripts\MOUSEKEY_pro_bypa
 ```
 
 `-Restore` copies back the newest timestamped backup. The original pre-change profile is also kept at `backups\MOUSEKEY_profiles.original.json`.
+
+## Rename sync
+
+Changing a mapping label in the UI can leave the stored action text stale. Run:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\scripts\sync_mapping_text.ps1"
+```
+
+It rewrites each text action payload from its `Display` label, restarts MouseKey, and leaves `profiles.json.bak`.
 
 ## Technical summary
 
