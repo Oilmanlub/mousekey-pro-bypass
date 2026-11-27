@@ -1,0 +1,76 @@
+{
+  "KeepRunningInBackgroundOnClose": true,
+  "CurrentProfileName": "Profile 1",
+  "StartOnStartupEnabled": false,
+  "LaunchCount": 1,
+  "DisableToggleEnabled": true,
+  "EnableToggleEnabled": true,
+  "ProUnlocked": false,
+  "StorePurchased": false,
+  "GrandfatheredFreeSlotLimit": 0,
+  "ConfigSchemaVersion": "s2",
+  "FreeCustomHotkeysCreated": 0,
+  "ReviewDismissed": false,
+  "PendingPurchaseToken": "",
+  "PendingPurchaseTimestamp": 0,
+  "OnboardingCompleted": true,
+  "ActionSoundEnabled": false,
+  "ActionSoundStyle": 0,
+  "ActionFlashEnabled": true,
+  "ActionFlashStyle": 1,
+  "CadenceIntervalMs": 450,
+  "HoldDurationMs": 2000,
+  "AppProfileLinks": [],
+  "KnownApps": [],
+  "PointerSpeedLinks": [],
+  "ScrollSpeedLinks": [],
+  "SuperScrollMultiplier": 5,
+  "Profiles": [
+    {
+      "Name": "Profile 1",
+      "DoubleEnabled": true,
+      "TripleEnabled": true,
+      "QuadEnabled": false,
+      "QuintEnabled": false,
+      "DoubleClickCount": 2,
+      "TripleClickCount": 1,
+      "QuadClickCount": 1,
+      "QuintClickCount": 1,
+      "DoubleMouseButton": "Middle",
+      "TripleMouseButton": "Middle",
+      "QuadMouseButton": "Middle",
+      "QuintMouseButton": "Middle",
+      "DoubleSelectionDisplay": "Enter",
+      "TripleSelectionDisplay": "F1",
+      "QuadSelectionDisplay": "Undo",
+      "QuintSelectionDisplay": "Select All",
+      "CustomHotKeys": [
+        {
+          "Display": "F1",
+          "ActionType": "MouseKey.CreateHotKeyWindow\u002BMacroAction, MouseKey, Version=2.2.6.0, Culture=neutral, PublicKeyToken=null",
+          "ActionJson": "{\r\n  \u0022Steps\u0022: [\r\n    {\r\n      \u0022$type\u0022: \u0022chord\u0022,\r\n      \u0022Chord\u0022: {\r\n        \u0022Ctrl\u0022: false,\r\n        \u0022Alt\u0022: false,\r\n        \u0022Shift\u0022: false,\r\n        \u0022Win\u0022: false,\r\n        \u0022MainVk\u0022: 112\r\n      }\r\n    }\r\n  ]\r\n}"
+        },
+        {
+          "Display": "Enter",
+          "ActionType": "MouseKey.CreateHotKeyWindow\u002BMacroAction, MouseKey, Version=2.2.6.0, Culture=neutral, PublicKeyToken=null",
+          "ActionJson": "{\r\n  \u0022Steps\u0022: [\r\n    {\r\n      \u0022$type\u0022: \u0022chord\u0022,\r\n      \u0022Chord\u0022: {\r\n        \u0022Ctrl\u0022: false,\r\n        \u0022Alt\u0022: false,\r\n        \u0022Shift\u0022: false,\r\n        \u0022Win\u0022: false,\r\n        \u0022MainVk\u0022: 13\r\n      }\r\n    }\r\n  ]\r\n}"
+        }
+      ],
+      "DynamicSlots": [],
+      "CustomMouseButtons": [
+        {
+          "Id": "Left",
+          "Name": "Left Button"
+        }
+      ],
+      "DeletedPresets": [],
+      "DisableButtonId": "Middle",
+      "DisableCadence": 5,
+      "EnableButtonId": "Middle",
+      "EnableCadence": 5,
+      "VisibleStaticSlots": 2
+    }
+  ],
+  "CustomMouseButtons": [],
+  "DeletedPresets": []
+}
